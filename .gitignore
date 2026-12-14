@@ -1,0 +1,27 @@
+# Lingkungan Python & cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Foto/video lokal (background ruangan, rekaman, video uji) - jangan diunggah
+background.png
+background*.png
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.webm
+*.gif
+
+# Log & file lokal lainnya
+*.log
+.DS_Store
+.env
+.env.*
+*.local
